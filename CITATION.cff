@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this result, please cite it as below."
+type: software
+title: "Two XOR Lemmas for Deterministic Communication in Restricted Models"
+abstract: >-
+  For a total Boolean function f with deterministic communication complexity
+  D(f), two lower bounds for computing the XOR of k copies in restricted
+  deterministic models. (1) Two-message protocols: cost at least
+  k log2 W(M_f) >= k (D(f) - 4)/2, where W is a fractional covering number of
+  the sign matrix that is multiplicative under tensor products, and the
+  amortized two-message cost equals log2 W(M_f). (2) Protocols with any
+  number of rounds in which every bit of Bob depends on a single coordinate
+  (the Broadcast Model M2 of Hazan and Kushilevitz): cost at least
+  k D(f) / (26 log2 D(f)) whenever the sign matrix has real rank at least 2.
+  Nothing is claimed for general two-party protocols. Proofs on paper only
+  (no Lean formalization); small cases are recomputed by an exact-arithmetic
+  script. Developed with AI assistance and checked by AI models of two
+  families; not peer-reviewed.
+authors:
+  - given-names: Yuki
+    family-names: Obuchi
+version: 1.0.0
+date-released: 2026-12-08
+repository-code: "https://github.com/ObuchiYuki/deterministic-xor-lemmas"
+url: "https://github.com/ObuchiYuki/deterministic-xor-lemmas"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - communication complexity
+  - XOR lemma
+  - direct sum
+  - deterministic protocols
+  - fractional covers

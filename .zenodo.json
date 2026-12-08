@@ -1,0 +1,47 @@
+{
+  "title": "Two XOR Lemmas for Deterministic Communication in Restricted Models",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p>For a total Boolean function f with deterministic communication complexity D(f), this note proves two lower bounds for computing the XOR of k copies in restricted deterministic models. (1) For two-message protocols the cost is at least k&middot;log<sub>2</sub> W(M<sub>f</sub>) &ge; k(D(f) &minus; 4)/2, where W is a fractional covering number of the sign matrix that is multiplicative under tensor products; the amortized two-message cost equals log<sub>2</sub> W(M<sub>f</sub>). The proof follows the fractional cover method of Karchmer, Kushilevitz and Nisan, with one step replaced. (2) For protocols with any number of rounds in which every bit of Bob depends on a single coordinate (the Broadcast Model M2 of Hazan and Kushilevitz) the cost is at least k&middot;D(f)/(26 log<sub>2</sub> D(f)) whenever the sign matrix of f has real rank at least 2. Nothing is claimed for general two-party protocols, where the exponent 1/2 of the known XOR bound is unchanged. The proofs are on paper only (no Lean formalization); small cases are recomputed by an exact-arithmetic script. Developed with AI assistance and checked by AI models of two families; not peer-reviewed.</p>",
+  "creators": [
+    {
+      "name": "Obuchi, Yuki"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "communication complexity",
+    "XOR lemma",
+    "direct sum",
+    "deterministic protocols",
+    "fractional covers"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2407.01802",
+      "relation": "cites",
+      "scheme": "arxiv",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "arXiv:2411.19003",
+      "relation": "cites",
+      "scheme": "arxiv",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "arXiv:2609.28691",
+      "relation": "cites",
+      "scheme": "arxiv",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://github.com/ObuchiYuki/deterministic-xor-lemmas",
+      "relation": "isSupplementedBy",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ],
+  "version": "1.0.0"
+}

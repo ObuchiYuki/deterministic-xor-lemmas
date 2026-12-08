@@ -1,0 +1,43 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={Two XOR Lemmas for Deterministic Communication in Restricted Models},
+  pdfauthor={Yuki Obuchi},
+  pdfsubject={Deterministic XOR lemmas for two-message protocols and for protocols with one coordinate-local party},
+  pdfkeywords={communication complexity, XOR lemma, direct sum, deterministic protocols, fractional covers},
+  pdfcreator={LaTeX},
+}
+\sloppy
+\title{Two XOR Lemmas for Deterministic Communication in Restricted Models:\\ \large Two-Message Protocols and Protocols with One Coordinate-Local Party}
+\author{Yuki Obuchi}
+\date{Research note, first published 2026-12-08\\ \small \url{https://github.com/ObuchiYuki/deterministic-xor-lemmas}}
+\begin{document}
+\maketitle
+\begin{abstract}
+For a total Boolean function $f : X \times  Y \to  \{0,1\}$ let $D(f)$ be its deterministic communication complexity and let $f^{\oplus k}$ be the XOR of $k$ independent copies. For general deterministic protocols the known lower bound in terms of $D(f)$ is $D(f^{\oplus k}) = \Omega (k \cdot  \sqrt{D(f)})$ (Iyer and Rao [IR24], with an observation of Yang reported in [Iye25]). This note records two lower bounds for restricted classes of protocols, both for all total $f$ and all $k \ge  1$.
+
+(1) Two-message protocols (Alice sends a message, Bob replies, and the transcript ends in a rectangle on which the sign matrix of the function has rank one; this includes the convention of [KKN95] in which Alice then outputs). The cost $T_2$ satisfies $T_2(f^{\oplus k}) \ge  k \cdot  \log _2 W(M_f) \ge  k \cdot  (D(f) - 4)/2$, where $W(M_f)$ is the value of a fractional covering linear program attached to the sign matrix $M_f$; moreover $\lim _k T_2(f^{\oplus k})/k = \log _2 W(M_f)$. The quantity $W$ is multiplicative under tensor products. The proof follows the weighted fractional cover method of [KKN95] and transfers it to the XOR; one step of that method, which is false for the XOR, is replaced by an inequality. The equality of the limit fails if one insists on two messages and monochromatic leaves known to both parties (Section 6.2).
+
+(2) Protocols with an unbounded number of alternations in which Alice's bits are arbitrary functions of $(x_1, \dots , x_k)$ while each bit of Bob depends on a single coordinate $y_i$, chosen by the history. Equivalently: one Alice holding $x_1, \dots , x_k$ and $k$ parties $\mathrm{Bob}_1, \dots , \mathrm{Bob}_k$ holding $y_1, \dots , y_k$, communicating on a blackboard. This is the Broadcast Model (M2) introduced by Hazan and Kushilevitz [HK17] as an intermediate model for the two-party direct-sum question. If the sign matrix of $f$ has real rank at least 2 (in particular if $D(f) \ge  3$), every such protocol for $f^{\oplus k}$ has cost at least $k \cdot  D(f) / (26 \log _2 D(f))$. The bound is shown for the weakest output convention (rank-one leaves); the statement in which Alice learns all $k$ values (the direct-sum form of [HK17]) is a corollary. In the terms of [HK17], for total Boolean functions whose sign matrix has real rank at least 2, the deterministic cost in M2 and the cost in the model M5 of $k$ independent two-party computations ($k$ times the two-party complexity with Alice knowing the output, which is at most $k \cdot  D(f)$) differ by at most a factor $O(\log  D(f))$.
+
+Neither statement says anything about general two-party protocols: there the exponent $1/2$ is unchanged, and Section 6 gives examples showing where each argument stops. Lower bounds for general protocols in other units (the rank of the sign matrix, randomized or information complexity) apply to the protocols considered here as well. The deterministic results of [HK17] are of one-round type (their Claim 21 and Observation 18); statement (2) does not bound the number of rounds, but it has a logarithmic factor, so it does not reach a loss-free direct sum (the form of Question 1 of [HK17], transported to M2), and it says nothing about their Question 22 (whose unit is the one-round complexity; for total functions, and under the reading of the model in Section 2.4 for finite relations with nonempty domain, the inequality asked for holds with equality by an elementary argument, Remark 5.7 and Proposition 5.8) or about their conjecture on the partial function INBA. One step of the proof of (2), a one-sided hardness condensation, is Lemma 5.2 of Mackenzie [Mac26] with rows and columns exchanged (the covering principle is due to Hrubeš [Hru25]); a proof is included for completeness.
+\end{abstract}
+
+\input{body.tex}
+
+\section*{Verification}
+The proofs are on paper only; there is no Lean formalization. Theorem~1, and Theorem~2 with Lemma~C, each passed independent adversarial checks by AI agents of the same model family as the derivation and a cross-family check by Gemini (Google); the text of this note was checked once more in each family by re-deriving every step from the text alone. No human expert has reviewed the proofs, and the note has not been peer-reviewed. The script \texttt{verify.py} in the repository recomputes the quantities of the note by brute force on small instances; it does not prove the theorems.
+
+\section*{Acknowledgments}
+The proofs, the text and the verifier were developed and checked with the help of AI assistants (Claude by Anthropic for drafting, the search for proofs and the checks; Gemini by Google for the cross-family check).
+
+\input{refs.tex}
+
+\vfill
+\noindent\small This note is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). The accompanying code is MIT-licensed.
+\end{document}
