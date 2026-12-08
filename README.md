@@ -3,9 +3,11 @@
 **For two-message protocols, computing the XOR of k copies of a total Boolean function f costs at least k·log₂ W(M_f) ≥ k·(D(f) − 4)/2, where W is a fractional covering number of the sign matrix that is multiplicative under tensor products. For protocols with any number of rounds in which every bit of Bob depends on a single coordinate (the Broadcast Model M2 of Hazan and Kushilevitz), it costs at least k·D(f)/(26·log₂ D(f)) whenever the sign matrix of f has real rank at least 2.**
 
 [![verify](https://github.com/ObuchiYuki/deterministic-xor-lemmas/actions/workflows/verify.yml/badge.svg)](https://github.com/ObuchiYuki/deterministic-xor-lemmas/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24968887.svg)](https://doi.org/10.5281/zenodo.24968887)
 
 **Author:** Yuki Obuchi  
 **First published:** 2026-12-08  
+**DOI:** [10.5281/zenodo.24968887](https://doi.org/10.5281/zenodo.24968887) (all versions)  
 **Status:** research note (not peer-reviewed). There is no Lean formalization; the proofs are on paper only. Small cases are recomputed by an exact-arithmetic script ([verify.py](verify.py)).
 
 ## Setting
@@ -122,7 +124,7 @@ Full entries are in [PROOF.md](PROOF.md).
 
 Use GitHub's "Cite this repository" button, or see [CITATION.cff](CITATION.cff).
 
-> Yuki Obuchi. *Two XOR Lemmas for Deterministic Communication in Restricted Models.* Research note, 2026. https://github.com/ObuchiYuki/deterministic-xor-lemmas
+> Yuki Obuchi. *Two XOR Lemmas for Deterministic Communication in Restricted Models.* Research note, 2026. Zenodo. https://doi.org/10.5281/zenodo.24968887. https://github.com/ObuchiYuki/deterministic-xor-lemmas
 
 ## Acknowledgments
 

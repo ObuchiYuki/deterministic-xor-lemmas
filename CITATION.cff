@@ -19,7 +19,8 @@ abstract: >-
 authors:
   - given-names: Yuki
     family-names: Obuchi
-version: 1.0.0
+version: 1.0.1
+doi: 10.5281/zenodo.24968887
 date-released: 2026-12-08
 repository-code: "https://github.com/ObuchiYuki/deterministic-xor-lemmas"
 url: "https://github.com/ObuchiYuki/deterministic-xor-lemmas"
@@ -32,3 +33,7 @@ keywords:
   - direct sum
   - deterministic protocols
   - fractional covers
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24968887
+    description: Concept DOI (all versions)
